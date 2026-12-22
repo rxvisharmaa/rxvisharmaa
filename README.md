@@ -37,10 +37,6 @@ I’m a dev working in software and AI engineering, with a focus on strong funda
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rxvisharmaa&theme=github_dark" alt="Profile summary"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rxvisharmaa&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph"/>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rxvisharmaa/rxvisharmaa/output/github-snake-dark.svg"/>
   <img src="https://raw.githubusercontent.com/rxvisharmaa/rxvisharmaa/output/github-snake.svg" width="100%" alt="Snake eating my contribution graph"/>
