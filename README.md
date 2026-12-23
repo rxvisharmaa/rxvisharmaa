@@ -6,7 +6,3 @@
   [LinkedIn](https://www.linkedin.com/in/rxvisharma/) · [Email](mailto:ravikumar8895799@gmail.com)
 
 </div>
-  
- 
-  
- 
